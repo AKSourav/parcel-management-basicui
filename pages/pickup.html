@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pickup Scheduling</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="header">
+<nav class="navbar">
+<a href="officer-home.html">Home</a>
+<a href="tracking-officer.html">Tracking</a>
+<a href="booking-history-officer.html">Booking History</a>
+<a href="delivery-update.html">Delivery Update</a>
+<a href="pickup.html">Pickup</a>
+</nav>
+<div class="user-controls">
+<div class="dropdown">
+<span>Welcome <span id="user"></span></span>
+<div class="dropdown-content">
+<a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</div>
+<div class="form-wrapper">
+<h3>Pickup Scheduling</h3>
+Booking ID:<input type="text"><br>
+Date & Time:<input type="datetime-local"><br><br>
+<button onclick="alert('Pickup Scheduled')">Save</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Edit Profile</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="header">
+<nav class="navbar">
+<a href="customer-home.html">Home</a>
+<a href="booking.html">Booking Service</a>
+<a href="tracking-customer.html">Tracking</a>
+<a href="booking-history-customer.html">Previous Booking</a>
+<a href="support.html">Contact Support</a>
+</nav>
+<div class="user-controls">
+<div class="dropdown">
+<span>Welcome <span id="user"></span></span>
+<div class="dropdown-content">
+<a href="edit-profile.html">Edit Profile</a>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</div>
+<div class="form-wrapper">
+<h3>Edit Profile</h3>
+<form onsubmit="return updateProfile()">
+Name:<input type="text" id="name" required><br>
+Email:<input type="email" id="email" required><br>
+Mobile:<input type="text" id="mobile" maxlength="10" required><br>
+User ID:<input type="text" id="userId" readonly><br>
+<button type="submit">Update Profile</button>
+</form>
+<p id="msg"></p>
+</div>
+<script src="../js/common.js"></script>
+<script>
+function editProfile() {
+    // Already on edit profile page
+}
+function updateProfile() {
+    // Simple update, in real app save to server
+    alert('Profile updated!');
+    return false;
+}
+</script>
+</body>
+</html>

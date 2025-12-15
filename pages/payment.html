@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="header">
+<nav class="navbar">
+<a href="customer-home.html">Home</a>
+<a href="booking.html">Booking Service</a>
+<a href="tracking-customer.html">Tracking</a>
+<a href="booking-history-customer.html">Previous Booking</a>
+<a href="support.html">Contact Support</a>
+</nav>
+<div class="user-controls">
+<div class="dropdown">
+<span>Welcome <span id="user"></span></span>
+<div class="dropdown-content">
+<a href="edit-profile.html">Edit Profile</a>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</div>
+<div class="form-wrapper">
+<h3>Payment</h3>
+Bill Amount: <input type="text" value="500" readonly><br><br>
+<button onclick="payNow()">Pay Now</button>
+</div>
+<script src="../js/payment.js"></script>
+</body>
+</html>

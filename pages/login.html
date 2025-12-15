@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav class="navbar">
+<a href="../index.html">Home</a>
+</nav>
+<div class="form-wrapper">
+<h3>Login</h3>
+<form onsubmit="return loginUser()">
+User ID:<br>
+<input type="text" id="userId" minlength="5" maxlength="20" required><br>
+Password:<br>
+<input type="password" id="password" required><br><br>
+<select id="role">
+<option value="customer">Customer</option>
+<option value="officer">Officer</option>
+</select><br><br>
+<button type="submit">Login</button>
+<p id="error"></p>
+</form>
+</div>
+<script src="../js/auth.js"></script>
+</body>
+</html>

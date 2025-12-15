@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Booking Service</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="header">
+<nav class="navbar">
+<a href="customer-home.html">Home</a>
+<a href="booking.html">Booking Service</a>
+<a href="tracking-customer.html">Tracking</a>
+<a href="booking-history-customer.html">Previous Booking</a>
+<a href="support.html">Contact Support</a>
+</nav>
+<div class="user-controls">
+<div class="dropdown">
+<span>Welcome <span id="user"></span></span>
+<div class="dropdown-content">
+<a href="edit-profile.html">Edit Profile</a>
+<a href="#" onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</div>
+<div class="form-wrapper">
+<h3>Booking Service</h3>
+<form onsubmit="return calculateCost()">
+<h4>Sender Information (Read Only)</h4>
+<input type="text" value="Auto-filled Name" readonly><br>
+<input type="text" value="Auto-filled Address" readonly><br>
+
+
+<h4>Receiver Information</h4>
+Name:<input type="text" required><br>
+Address:<input type="text" required><br>
+Pin Code:<input type="text" required><br>
+Contact:<input type="text" required><br>
+
+
+<h4>Parcel Details</h4>
+Weight (g):<input type="number" id="weight" required><br>
+Contents:<input type="text" required><br>
+
+
+<h4>Shipping Options</h4>
+<select id="speed">
+<option>Standard</option>
+<option>Express</option>
+</select><br><br>
+
+
+<button type="submit">Proceed to Payment</button>
+</form>
+</div>
+<script src="../js/booking.js"></script>
+</body>
+</html>
